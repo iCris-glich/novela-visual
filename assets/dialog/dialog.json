@@ -1,0 +1,20 @@
+{
+    "sakura": [
+        {
+            "dialog": "Hola... ¿Quién eres?...",
+            "expression": "neutral",
+            "opcion": null
+        },
+        {
+            "dialog": "¡AH! Ya recorde quien eres.",
+            "expression": "feliz",
+            "opcion": null
+        }
+    ],
+    "Prota": [
+        {
+            "dialog": "Mi nombre es [nombre de jugador]",
+            "opcion": null
+        }
+    ]
+}
